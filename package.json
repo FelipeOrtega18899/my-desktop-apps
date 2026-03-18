@@ -1,0 +1,13 @@
+{
+  "name": "app-imc",
+  "version": "1.0.0",
+  "description": "Calculadora de IMC",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^28.3.3",
+    "electron-packager": "^17.1.2"
+  }
+}

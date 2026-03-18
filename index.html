@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de IMC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Calculadora de IMC</h1>
+    <p class="subtitulo">Ingresa tus datos para conocer tu índice de masa corporal</p>
+
+    <div class="campo">
+      <label for="peso">Peso (kg)</label>
+      <input type="number" id="peso" placeholder="Ejemplo: 70" min="1" max="300">
+    </div>
+
+    <div class="campo">
+      <label for="altura">Altura (cm)</label>
+      <input type="number" id="altura" placeholder="Ejemplo: 175" min="1" max="250">
+    </div>
+
+    <button id="btn-calcular">Calcular IMC</button>
+
+    <div id="resultado" class="resultado oculto">
+      <p id="valor-imc" class="imc-numero"></p>
+      <p id="categoria" class="imc-categoria"></p>
+      <p id="descripcion" class="imc-descripcion"></p>
+    </div>
+
+    <button id="btn-limpiar" class="btn-secundario oculto">Calcular de nuevo</button>
+
+  </div>
+
+  <script src="renderer.js"></script>
+
+</body>
+</html>
